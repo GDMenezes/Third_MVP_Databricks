@@ -4,7 +4,7 @@
 
 Este projeto tem como objetivo analisar o desempenho logístico da empresa Food Papers, que vem enfrentando aumento nos custos logísticos e reclamações de clientes relacionadas a atrasos nas entregas.
 
-A solução foi desenvolvida utilizando a arquitetura Medallion (Bronze, Silver e Gold) no Databricks Community Edition, com uso de PySpark e Spark SQL, permitindo a criação de indicadores estratégicos para apoiar a tomada de decisão gerencial.
+A solução foi desenvolvida utilizando a arquitetura Medallion (Bronze, Silver e Gold) no Databricks Free Edition, com uso de PySpark e Spark SQL, permitindo a criação de indicadores estratégicos para apoiar a tomada de decisão gerencial.
 
 🎯 Problema de Negócio
 
@@ -94,7 +94,7 @@ Foi identificada a necessidade de um novo processo de BID logístico, já que o 
 
 🛠️ Tecnologias Utilizadas
 
-Databricks Community Edition
+Databricks Free Edition
 
 Apache Spark
 
@@ -120,6 +120,4 @@ Implementação de alertas de desempenho logístico
 
 👤 Autor
 
-Projeto desenvolvido por [Seu Nome Aqui]
-📧 Opcional: email
-💼 Opcional: LinkedIn
+Projeto desenvolvido por Gabriel Silva Menezes
